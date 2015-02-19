@@ -6,4 +6,4 @@
 ![Page au format blog](https://raw.githubusercontent.com/c3rb-org/template_RGAA_C3rb/master/Sources/wiki/blogcategory.png)
 
 ## Page d'article
-![Page d'article](https://raw.githubusercontent.com/c3rb-org/template_RGAA_C3rb/master/Sources/wiki/article.png)
+![](https://github.com/c3rb-org/template_RGAA_C3rb/blob/master/Sources/wiki/article.png)
