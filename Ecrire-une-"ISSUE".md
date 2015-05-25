@@ -1,4 +1,4 @@
-Les Issues doivent être rédigées comme ceci (en Francais ou Anglais): 
+Les Issues doivent être rédigées comme ceci (en Francais ou Anglais):
 _Issues should be written like this_
 
 
