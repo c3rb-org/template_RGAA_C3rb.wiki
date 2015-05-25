@@ -1,1 +1,0 @@
-## Utiliser le menu de droite pour naviguer entre les pages
