@@ -6,11 +6,11 @@ _Issues should be written like this_
 
 ...
 
-**Résultat attendu** ( _Expected result_ )
+**Résultat Actuel** ( _Actual result_ )
 
 ...
 
-**Résultat Actuel** ( _Actual result_ )
+**Résultat attendu** ( _Expected result_ )
 
 ...
 
