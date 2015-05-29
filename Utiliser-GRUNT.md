@@ -14,7 +14,7 @@
 	
 > Permet de lancer la mise a jour des dépendances git :
 	
->`npm install`
+>`npm update`
 
 ### Intégrer les mises à jour des dépendances github dans le dossier local (il est nécessaire de mettre à jour les dépendances git en amont) :
 1. Se placer dans le dossier projet/sources pour dialoguer avec le systeme grunt mis en place.
