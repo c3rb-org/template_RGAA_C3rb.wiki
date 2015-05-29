@@ -33,7 +33,6 @@
 	
 >`grunt watch`
 
-***
 
 ### CREER LE DOSSIER DIST POUR LES PROJETS FINIS
 1. Se placer dans le dossier projet/sources
