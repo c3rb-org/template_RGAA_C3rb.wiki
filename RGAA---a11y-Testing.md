@@ -2,7 +2,7 @@ You have many ways to test your website.
 
 ###### Bookmarklet:
 
-You can going on [a11y.css](http://ffoodd.github.io/a11y.css/), generate your bookmaklet and drag and drop the a11y.css button in you bookmark bar.
+You can going on [a11y.css](http://ffoodd.github.io/a11y.css/), generate your bookmaklet and drag and drop the a11y.css button in you bookmarks bar.
 
 ###### Browser Extension:
 
