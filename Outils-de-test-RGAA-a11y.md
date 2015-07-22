@@ -1,12 +1,11 @@
-You have many ways to test your website.
+Vous avez plusieurs possibilités pour tester le template ou n'importe quel site web.
 
 ###### Bookmarklet:
 
-You can going on [a11y.css](http://ffoodd.github.io/a11y.css/), generate your bookmaklet and drag and drop the a11y.css button in you bookmarks bar.
+Vous pouvez aller sur [a11y.css](http://ffoodd.github.io/a11y.css/), générer votre bookmaklet (le bouton a11y.css) et le déplacer dans votre bar des favoris.
 
-###### Browser Extension:
+###### Extensions Navigateur:
 
-You can install extension for your browser.
 * [Google Chrome](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb)
 * Firefox
   * [Tanaguru Contrast Tester](https://addons.mozilla.org/fr/firefox/addon/tanaguru-contrast-finder/?src=search)
