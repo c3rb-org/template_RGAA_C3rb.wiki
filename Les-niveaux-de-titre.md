@@ -3,21 +3,15 @@
 ### H1
 La balise H1 du template_RGAA_C3rb correspond au titre de la page active.
 
-* Option 1 - il est possible de configurer le titre des pages, Cela afin d'y ajouter le titre du site. Dans l'administration (Système > Configuration > Site > Paramètre SEO > Nom du site dans les titres) 
+* Option 1 - il est possible de configurer le titre des pages, Cela afin d'y ajouter le titre du site. Dans l'administration (Système > Configuration > Site > Paramètre SEO > Nom du site dans les titres)  
+`Résultat :`  
+`<h1> titre page </h1>`  
+`Ou <h1> titre page + titre site </h1> `  
+`Ou <h1> titre site + titre page </h1> `
 
-    `Résultat :`
-
-    `<h1> titre page </h1>`
-
-    `Ou <h1> titre page + titre site </h1> `
-
-    `Ou <h1> titre site + titre page </h1> `
-
-* Option 2 - il est possible de configurer le titre des pages pour voir afficher uniquement le titre du site. Dans l'administration du template (Extension > Gestion des templates >  C3rb_rgaa > paramètres > Contenu du titre H1)
-
-    `Résultat : `
-
-    `<h1> titre site </h1> `
+* Option 2 - il est possible de configurer le titre des pages pour voir afficher uniquement le titre du site. Dans l'administration du template (Extension > Gestion des templates >  C3rb_rgaa > paramètres > Contenu du titre H1)  
+`Résultat : `  
+`<h1> titre site </h1> `
 
 -
 > Par defaut le titre H1 n'est visible que par les lecteurs d'écrans. A partir des paramètres du template, vous pouvez choisir d'afficher le titre sur vos pages (Extension > Gestion des templates >  C3rb_rgaa > paramètres >  Afficher le titre du site)
@@ -26,12 +20,12 @@ La balise H1 du template_RGAA_C3rb correspond au titre de la page active.
 La balise H2 du template_RGAA_C3rb correspond aux titres des modules et à l'en-tête de page.
 
 * **Page blog** : l'en-tête de page est un H2, les titres d'articles de la catégorie sont des H3.  
-Si l’entête est masqué, celle-ci reste dans le code mais n'est visible que pour les lecteurs d'écran.  
-Si les titres des articles du blog sont masqués, ceux-ci reste dans le code mais ne sont visibles que pour les lecteurs d'écran.
+ Si l’entête est masqué, celle-ci reste dans le code mais n'est visible que pour les lecteurs d'écran.  
+ Si les titres des articles du blog sont masqués, ceux-ci reste dans le code mais ne sont visibles que pour les lecteurs d'écran.
 
-* **Page article** : l'en-tête de page est un H2 (correspond au titre du lien de menu ), le titre de l'article est un H3.
-Si l’entête est masqué, celle-ci disparait du code pour laissé place au titre de l'article (en H2).  
-Si le titre est masqué, celui-ci reste dans le code mais n'est visible que pour les lecteurs d'écran (en H2).
+* **Page article** : l'en-tête de page est un H2 (correspond au titre du lien de menu ), le titre de l'article est un H3.  
+ Si l’entête est masqué, celle-ci disparait du code pour laissé place au titre de l'article (en H2).  
+ Si le titre est masqué, celui-ci reste dans le code mais n'est visible que pour les lecteurs d'écran (en H2).
 
 * **Page composant** : l'en-tête de page doit être un H2.
 * **Page composant externe** : l'en-tête de page doit être un H2.
