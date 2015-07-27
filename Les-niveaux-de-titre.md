@@ -29,11 +29,13 @@ La balise H2 du template_RGAA_C3rb correspond aux titres des modules et à l'en-
 Si l’entête est masqué, celle-ci reste dans le code mais n'est visible que pour les lecteurs d'écran.  
 Si les titres des articles du blog sont masqués, ceux-ci reste dans le code mais ne sont visibles que pour les lecteurs d'écran.
 
-* **Page article** : l'en-tête de page est un H2 (correspond au titre du lien de menu )
-Si l’entête est masqué, celle-ci disparait du code pour laissé place au titre de larticle.  
-Si le titre est masqué, celui-ci reste dans le code mais n'est visible que pour les lecteurs d'écran.
+* **Page article** : l'en-tête de page est un H2 (correspond au titre du lien de menu ), le titre de l'article est un H3.
+Si l’entête est masqué, celle-ci disparait du code pour laissé place au titre de l'article (en H2).  
+Si le titre est masqué, celui-ci reste dans le code mais n'est visible que pour les lecteurs d'écran (en H2).
 
-* **Page composant** : l'en-tête de page est un H2
-* **Page composant externe** : l'en-tête de page doit être un H2
+* **Page composant** : l'en-tête de page doit être un H2.
+* **Page composant externe** : l'en-tête de page doit être un H2.
+
+### H3
 
 
