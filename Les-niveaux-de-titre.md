@@ -1,6 +1,6 @@
 ## Sémantique des balises de titres
 
-### H1
+### H1 test
 La balise H1 du template_RGAA_C3rb correspond au titre de la page active.
 
 * Option 1 - il est possible de configurer le titre des pages, Cela afin d'y ajouter le titre du site. Dans l'administration (Système > Configuration > Site > Paramètre SEO > Nom du site dans les titres)  
