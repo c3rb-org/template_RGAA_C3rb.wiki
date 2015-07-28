@@ -33,5 +33,4 @@ Dans le cas ou l'en-tete est masquée : Si la page consultée propose plusieurs 
 * **Page composant externe** : l'en-tête de page doit être un H2.
 
 ### H3
-
-
+La balise H3 du template_RGAA_C3rb correspond aux titres des articles
