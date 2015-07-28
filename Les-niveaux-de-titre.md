@@ -1,9 +1,9 @@
 ## Sémantique des balises de titres
 
-### H1 test
+### H1
 La balise H1 du template_RGAA_C3rb correspond au titre de la page active.
 
-* Option 1 - il est possible de configurer le titre des pages, Cela afin d'y ajouter le titre du site. Dans l'administration (Système > Configuration > Site > Paramètre SEO > Nom du site dans les titres)  
+* Option 1 - il est possible de configurer le titre des pages, cela afin d'y ajouter le titre du site. Dans l'administration (Système > Configuration > Site > Paramètre SEO > Nom du site dans les titres)  
 `Résultat :`  
 `<h1> titre page </h1>`  
 `Ou <h1> titre page + titre site </h1> `  
@@ -20,16 +20,16 @@ La balise H1 du template_RGAA_C3rb correspond au titre de la page active.
 La balise H2 du template_RGAA_C3rb correspond aux titres des modules et à l'en-tête de page.
 
 * **Page blog** : l'en-tête de page est un H2, les titres d'articles de la catégorie sont des H3.  
- Si l’entête est masqué, celle-ci reste dans le code mais n'est visible que pour les lecteurs d'écran.  
- Si les titres des articles du blog sont masqués, ceux-ci reste dans le code mais ne sont visibles que pour les lecteurs d'écran.
+ Si l’en-tête est masqué, celui-ci reste dans le code mais n'est visible que pour les lecteurs d'écran.  
+ Si les titres des articles du blog sont masqués, ceux-ci restent dans le code mais ne sont visibles que pour les lecteurs d'écran.
 
 * **Page article** : l'en-tête de page est un H2 (correspond au titre du lien de menu ), le titre de l'article est un H3.  
- Si l’entête est masqué, celle-ci disparait du code pour laissé place au titre de l'article (en H2).  
+ Si l’en-tête est masqué, celui-ci disparaît du code pour laisser place au titre de l'article (en H2).  
  Si le titre est masqué, celui-ci reste dans le code mais n'est visible que pour les lecteurs d'écran (en H2).
 
 * **Page composant (joomla!3)** : l'en-tête de page doit être un H2.
 > Un système de gestion du H2 est mis en place pour le premier titre de chaque composant natif joomla!3.  
-Dans le cas ou l'en-tete est masquée : Si la page consultée propose plusieurs sous-titres après l’en-tête (ex page blog d'article) alors le H2 de l’en-tête est en class="sr-only" les autres titre en H3. A l'inverse si la page consultée ne propose qu'un titre supplémentaire alors celui-ci prends la place du H2 (équivalent au système Page blog, Page article décrit ci dessus).
+Dans le cas ou l'en-tête est masqué : Si la page consultée propose plusieurs sous-titres après l’en-tête (ex page blog d'article) alors le H2 de l’en-tête est en class="sr-only" les autres titre en H3. A l'inverse si la page consultée ne propose qu'un titre supplémentaire alors celui-ci prends la place du H2 (équivalent au système Page blog, Page article décrit ci dessus).
 * **Page composant externe** : l'en-tête de page doit être un H2.
 
 ### H3
