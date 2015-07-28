@@ -27,7 +27,9 @@ La balise H2 du template_RGAA_C3rb correspond aux titres des modules et à l'en-
  Si l’entête est masqué, celle-ci disparait du code pour laissé place au titre de l'article (en H2).  
  Si le titre est masqué, celui-ci reste dans le code mais n'est visible que pour les lecteurs d'écran (en H2).
 
-* **Page composant** : l'en-tête de page doit être un H2.
+* **Page composant (joomla!3)** : l'en-tête de page doit être un H2.
+> Un système de gestion du H2 est mis en place pour le premier titre de chaque composant natif joomla.  
+Dans le cas ou l'en-tete est masquée : Si la page consultée propose plusieurs sous-titres après l’en-tête (ex page blog d'article) alors le H2 de l’en-tête est en class="sr-only" les autres titre en H3. A l'inverse si la page consultée ne propose qu'un titre supplémentaire alors celui-ci prends la place du H2.
 * **Page composant externe** : l'en-tête de page doit être un H2.
 
 ### H3
