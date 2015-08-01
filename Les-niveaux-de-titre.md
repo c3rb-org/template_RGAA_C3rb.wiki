@@ -18,7 +18,7 @@ La balise H1 du template_RGAA_C3rb correspond au titre de la page active.
 
 ### H2
 La balise H2 du template_RGAA_C3rb correspond aux titres des modules et à l'en-tête de page.
-
+* **Modules** : (...)
 * **Page blog** : l'en-tête de page est un H2, les titres d'articles de la catégorie sont des H3.  
  Si l’en-tête est masqué, celui-ci reste dans le code mais n'est visible que pour les lecteurs d'écran.  
  Si les titres des articles du blog sont masqués, ceux-ci restent dans le code mais ne sont visibles que pour les lecteurs d'écran.
