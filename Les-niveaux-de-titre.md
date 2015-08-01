@@ -18,7 +18,7 @@ La balise H1 du template_RGAA_C3rb correspond au titre de la page active.
 
 ### H2
 La balise H2 du template_RGAA_C3rb correspond aux titres des modules et à l'en-tête de page.
-* **Modules** : (...)
+* **Modules** : Par defaut le template inscrit des H2 pour les titres des modules, cela afin de s'inscrire dans un outline logique. il est possible de désactiver cette option pour laisser joomla géré les titres dans )Extension > Gestion des templates >  C3rb_rgaa > paramètres >  titre des modules) 
 * **Page blog** : l'en-tête de page est un H2, les titres d'articles de la catégorie sont des H3.  
  Si l’en-tête est masqué, celui-ci reste dans le code mais n'est visible que pour les lecteurs d'écran.  
  Si les titres des articles du blog sont masqués, ceux-ci restent dans le code mais ne sont visibles que pour les lecteurs d'écran.
