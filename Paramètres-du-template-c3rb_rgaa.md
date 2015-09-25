@@ -32,5 +32,5 @@ Affiche une aide pour chaque module avec :
 ## Afficher l'aide technique HTML5
 Choix : Non / Oui (Non par défaut)
 
-
+Affiche un découpage HTML5 et plus du site 
 
