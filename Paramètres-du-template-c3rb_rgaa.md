@@ -14,6 +14,8 @@ Par défault, le titre du site n'est pas visible à l'écran, cette option perme
 ## Forcer la gestion des titres des modules par le template
 Choix : Non / Oui (Oui par défaut)
 
+Affiche un découpage HTML5 et plus du site visible en front-end
+
 Le template réécrit les niveaux de titre des modules à des fins d'accessibilité. Vous pouvez repasser sur un système standard joomla en choisissant Non. voir : [Les niveaux de titre](https://github.com/c3rb-org/template_RGAA_C3rb/wiki/Les-niveaux-de-titre)
 
 # AIDE TECHNIQUE
