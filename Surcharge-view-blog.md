@@ -1,8 +1,8 @@
 **Pour surcharger une view blog dans le dossier html/category :**
 
 1. Copier coller la view : template/html/category/blog.php
-2. Modifier le nom du fichier copier en (par exemple) : html/category/blogspecial.php
-3. Modifier ce nouveau fichier blogspecial.php comme suit (cela résout des erreurs d'affichage des nouvelles view créée et sélectionnées)  :   
+2. Modifier le nom du fichier copié en (par exemple) : html/category/blogspecial.php
+3. Modifier ce nouveau fichier blogspecial.php comme suit (cela résout des erreurs d'affichage des nouvelles views créées et sélectionnées)  :   
 
 > Ajouter apres le JHtml::_('behavior.caption'); (~L14)   
 > `//Add for override blog view`  
@@ -38,4 +38,4 @@
 > `}`  
 > `//End Add for override blog view`  
 
-Une fois modifié, la view est prete a être utilisé dans la configuration backend de joomla avec toutes les option fonctionnelle.
+Une fois modifiée, la view est prête à être utilisée dans la configuration back-end de joomla avec toutes les options fonctionnelles.
