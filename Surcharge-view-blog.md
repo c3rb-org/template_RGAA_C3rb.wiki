@@ -5,8 +5,8 @@
 3. Modifier ce nouveau fichier blogspecial.php (cela résout des erreurs d'affichage des nouvelles view créée et sélectionnées) 
 Ajouter apres le JHtml::_('behavior.caption'); (~L14)
 
-`//Add for override blog view`
-`$params		= $this->params;`
+`//Add for override blog view`  
+`$params		= $this->params;`  
 `$numLeading	= $params->def('num_leading_articles', 1);`
 `$numIntro	= $params->def('num_intro_articles', 4);`
 `$numLinks	= $params->def('num_links', 4);`
