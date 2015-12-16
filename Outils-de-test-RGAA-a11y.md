@@ -2,7 +2,7 @@ Vous avez plusieurs possibilités pour tester le template ou n'importe quel site
 
 ###### Bookmarklet:
 
-Vous pouvez aller sur [a11y.css](http://ffoodd.github.io/a11y.css/), générer votre bookmaklet (le bouton a11y.css) et le déplacer dans votre bar des favoris.
+Vous pouvez aller sur [a11y.css](http://ffoodd.github.io/a11y.css/), générer votre bookmaklet (le bouton a11y.css) et le déplacer dans votre barre des favoris.
 
 ###### Extensions Navigateur:
 
