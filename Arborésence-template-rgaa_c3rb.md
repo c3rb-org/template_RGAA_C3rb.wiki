@@ -1,5 +1,5 @@
 ## Respect de l'existant
-Cela afin de conserver une possible évolution du template par le biais de mise à jour, vous trouverez ci-dessous un schéma de l'arborescence de celui-ci indiquant ce qu'il est possible ou non de faire.
+Afin de conserver la possibilité d'une évolution du template par le biais de mises à jour, vous trouverez ci-dessous un schéma de l'arborescence de celui-ci, indiquant ce qu'il est possible ou non de faire.
 
 ![](http://i.imgur.com/zJ8EZmI.jpg?1)
 
