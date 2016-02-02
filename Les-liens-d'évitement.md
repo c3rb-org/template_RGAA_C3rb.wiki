@@ -3,13 +3,15 @@
 _source: Alsacréations_
 
 ## En image
-Dans notre cas, ces liens d'évitements (Aller a la recherche, aller au contenu, etc.) ne sont disponibles et visibles qu'a l'utilisation de la touche tab en top du site  
-![lien évitement image](http://i.imgur.com/hJjrmDP.gif)
+Dans notre cas, ces liens d'évitement (Aller à la recherche, aller au contenu, etc.) ne sont disponibles et visibles qu'à l'utilisation de la touche tab en top du site.
+![liens d'évitement](http://i.imgur.com/hJjrmDP.gif)
 
-## La configuration des liens d'évitements dans le template RGAA_C3rb
-Par défaut le template propose 3 liens d'évitements.
-Un vers le contenu, un vers la recherche et un vers le menu principal.
-Ces liens doivent être configurés dans l'administration du template et attaché a l'ID des modules correspondant.
-Par exemple si mon module de recherche a l'ID 320.
-La zone de saisie du lien d'évitement doit être renseigné avec 320 (template > c3rb_rgaa > Paramêtre > lien évitement > ID du module de recherche)  
-![configurer les liens evitements](http://i.imgur.com/f7WzV8t.gif)
+## La configuration des liens d'évitement dans le template RGAA_C3rb
+Par défaut le template propose 3 liens d'évitement:
+* Un vers le contenu
+* un vers la recherche 
+* un vers le menu principal.
+
+Ces liens doivent être configurés dans l'administration du template et attachés à l'ID des modules correspondants.
+Par exemple si mon module de recherche a pour ID 320, la zone de saisie du lien d'évitement doit être renseignée avec 320 (template > c3rb_rgaa > Paramètres > liens d'évitement : saisir l'ID du module de recherche)  
+![configurer les liens d'évitement](http://i.imgur.com/f7WzV8t.gif)
