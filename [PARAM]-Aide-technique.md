@@ -14,4 +14,9 @@ Affiche une aide sur chaque module en front-end avec :
 Choix : Non / Oui (Non par défaut)
 
 Affiche un découpage HTML5 et plus du site 
+Vous trouverez : 
+* Les niveaux de titre
+* Le découpage HTML5 
+* Un détail des constructions des pages  
+Exemple :   
 ![](http://i.imgur.com/AAaaNqG.jpg)
