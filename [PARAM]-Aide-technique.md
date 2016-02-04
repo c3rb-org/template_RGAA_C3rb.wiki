@@ -2,7 +2,7 @@
 ### Afficher l'aide technique des modules
 Choix : Non / Oui (Non par défaut)
 
-Affiche une aide pour chaque module avec : 
+Affiche une aide sur et chaque module en front-end avec : 
 * le nom de la position du module
 * le nombre de module dans la position
 * la taille bootstrap dans l'admin
