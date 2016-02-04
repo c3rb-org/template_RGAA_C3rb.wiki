@@ -14,4 +14,4 @@ Affiche une aide sur chaque module en front-end avec :
 Choix : Non / Oui (Non par défaut)
 
 Affiche un découpage HTML5 et plus du site 
-
+![](http://i.imgur.com/AAaaNqG.jpg)
