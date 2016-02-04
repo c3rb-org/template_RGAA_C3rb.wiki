@@ -1,1 +1,0 @@
-[C3rb informatique - 2016](http://c3rb.org/)
