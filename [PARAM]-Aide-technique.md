@@ -7,7 +7,8 @@ Affiche une aide pour chaque module avec :
 * le nombre de module dans la position
 * la taille bootstrap dans l'admin
 * le style du module
-* le nom du module
+* le nom du module  
+![](http://i.imgur.com/yQdfkQ4.jpg)
 
 ### Afficher l'aide technique HTML5
 Choix : Non / Oui (Non par défaut)
