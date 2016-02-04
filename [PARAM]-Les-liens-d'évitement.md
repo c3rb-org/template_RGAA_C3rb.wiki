@@ -1,4 +1,4 @@
-## La configuration des liens d'évitement dans le template RGAA_C3rb
+## Paramètre : liens d'évitement.
 Par défaut le template propose 3 liens d'évitement:
 * Un vers le contenu
 * un vers la recherche 
