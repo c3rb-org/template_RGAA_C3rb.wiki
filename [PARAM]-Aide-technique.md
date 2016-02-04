@@ -1,5 +1,5 @@
-# AIDE TECHNIQUE
-## Afficher l'aide technique des modules
+## Paramètre template
+### Afficher l'aide technique des modules
 Choix : Non / Oui (Non par défaut)
 
 Affiche une aide pour chaque module avec : 
@@ -9,7 +9,7 @@ Affiche une aide pour chaque module avec :
 * le style du module
 * le nom du module
 
-## Afficher l'aide technique HTML5
+### Afficher l'aide technique HTML5
 Choix : Non / Oui (Non par défaut)
 
 Affiche un découpage HTML5 et plus du site 
