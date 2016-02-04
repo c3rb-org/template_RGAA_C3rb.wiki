@@ -14,9 +14,9 @@ Choix : Non / Oui (Oui par défaut)
 
 Affiche un découpage HTML5 et plus du site visible en front-end
 
-Le template réécrit les niveaux de titre des modules à des fins d'accessibilité. Vous pouvez repasser sur un système standard joomla en choisissant Non. voir : [Les niveaux de titre](https://github.com/c3rb-org/template_RGAA_C3rb/wiki/Les-niveaux-de-titre)
+Le template réécrit les niveaux de titre des modules à des fins d'accessibilité. Vous pouvez repasser sur un système standard joomla en choisissant Non.
 
-## Template - Sémantique des balises de titres
+## Sémantique des balises de titres
 
 ### H1
 La balise H1 du template_RGAA_C3rb correspond au titre de la page active.
