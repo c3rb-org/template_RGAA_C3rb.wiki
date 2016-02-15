@@ -1,7 +1,7 @@
 ###Configuration de l'affichage
 ####Dans la configuration générale  
 Dans la configuration générale de joomla :  
->Configuration > Article > onglet Agencement > Image en texte d'intro ou Image en texte complet"  
+>Configuration > Article > onglet Agencement > Image en texte d'intro ou Image en texte complet  
 
 Affichage  Image en texte d'intro : Aucun
 - image à insérer -
