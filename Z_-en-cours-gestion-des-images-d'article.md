@@ -2,6 +2,7 @@
 ####Dans la configuration générale  
 Dans la configuration générale de joomla :  
 >Configuration > Article > onglet Agencement > Image en texte d'intro ou Image en texte complet (controle de la position de l'image)  
+![](http://i.imgur.com/dr7TIje.png?1)
 
 ---  
 #####Affichage  Image en texte d'intro : Aucun  
