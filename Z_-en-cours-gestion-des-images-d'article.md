@@ -21,6 +21,7 @@ Dans la configuration générale de joomla :
   * Image à droite (col bootstrap 3)  
 
 >Cet affichage est optimisé pour des agencements d'article en pleine largeur (affichage blog sur une colonne).
+![](http://i.imgur.com/UYSPPEh.png?1)
 
 ***
 
@@ -31,7 +32,7 @@ Dans la configuration générale de joomla :
   * Texte d'intro (col bootstrap 9)  
 
 >Cet affichage est optimisé pour des agencements d'article en pleine largeur (affichage blog sur une colonne).
-
+![](http://i.imgur.com/VtctUEX.png?1)
 ***
 
 ####Dans la configuration de chaque article
